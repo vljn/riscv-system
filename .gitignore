@@ -3,6 +3,7 @@
 db/
 incremental_db/
 .qsys_edit/
+*_tmp/
 *_temp/
 *_tempmsg/
 

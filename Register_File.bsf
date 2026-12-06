@@ -21,7 +21,7 @@ applicable agreement for further details.
 (header "symbol" (version "1.2"))
 (symbol
 	(rect 16 16 304 176)
-	(text "Register_File" (rect 5 0 78 14)(font "Arial" (font_size 8)))
+	(text "register_file" (rect 5 0 78 14)(font "Arial" (font_size 8)))
 	(text "inst" (rect 8 144 25 156)(font "Arial" ))
 	(port
 		(pt 0 32)
