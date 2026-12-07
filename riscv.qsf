@@ -37,7 +37,7 @@
 
 
 set_global_assignment -name FAMILY "Cyclone III"
-set_global_assignment -name DEVICE AUTO
+set_global_assignment -name DEVICE EP3C16F484C6
 set_global_assignment -name TOP_LEVEL_ENTITY riscv_top_level
 set_global_assignment -name ORIGINAL_QUARTUS_VERSION 13.1
 set_global_assignment -name PROJECT_CREATION_TIME_DATE "18:25:41  AUGUST 18, 2026"
@@ -48,47 +48,33 @@ set_global_assignment -name EDA_OUTPUT_DATA_FORMAT "VERILOG HDL" -section_id eda
 set_global_assignment -name PARTITION_NETLIST_TYPE SOURCE -section_id Top
 set_global_assignment -name PARTITION_FITTER_PRESERVATION_LEVEL PLACEMENT_AND_ROUTING -section_id Top
 set_global_assignment -name PARTITION_COLOR 16764057 -section_id Top
-set_global_assignment -name VHDL_FILE components/mux16_32_bit.vhd
-set_global_assignment -name QIP_FILE components/mux16_32_bit.qip
-set_global_assignment -name SOURCE_FILE components/mux16_32_bit.cmp
-set_global_assignment -name VHDL_FILE components/mux2_32.vhd
-set_global_assignment -name QIP_FILE components/mux2_32.qip
-set_global_assignment -name SOURCE_FILE components/mux2_32.cmp
-set_global_assignment -name VHDL_FILE components/logic_shifter.vhd
-set_global_assignment -name QIP_FILE components/logic_shifter.qip
-set_global_assignment -name SOURCE_FILE components/logic_shifter.cmp
-set_global_assignment -name VHDL_FILE components/const_max.vhd
-set_global_assignment -name QIP_FILE components/const_max.qip
-set_global_assignment -name SOURCE_FILE components/const_max.cmp
-set_global_assignment -name VHDL_FILE components/cmp_signed_32_bit.vhd
-set_global_assignment -name QIP_FILE components/cmp_signed_32_bit.qip
-set_global_assignment -name SOURCE_FILE components/cmp_signed_32_bit.cmp
-set_global_assignment -name VHDL_FILE components/arithmetic_shifter.vhd
-set_global_assignment -name QIP_FILE components/arithmetic_shifter.qip
-set_global_assignment -name SOURCE_FILE components/arithmetic_shifter.cmp
-set_global_assignment -name BDF_FILE "cpu parts/OpDecoder.bdf"
-set_global_assignment -name BDF_FILE "cpu parts/ControlUnit.bdf"
-set_global_assignment -name BDF_FILE "cpu parts/alu.bdf"
-set_global_assignment -name BDF_FILE components/half_adder.bdf
-set_global_assignment -name BDF_FILE components/full_adder_32_bit.bdf
-set_global_assignment -name BDF_FILE components/full_adder_8_bit.bdf
-set_global_assignment -name BDF_FILE components/full_adder_1_bit.bdf
-set_global_assignment -name BDF_FILE components/decoder_4_bit.bdf
-set_global_assignment -name BDF_FILE Register_File.bdf
-set_global_assignment -name BDF_FILE GP_Register_1bit.bdf
-set_global_assignment -name BDF_FILE GP_Register.bdf
-set_global_assignment -name BDF_FILE riscv_top_level.bdf
-set_global_assignment -name BDF_FILE riscv_core.bdf
-set_global_assignment -name BDF_FILE components/ext12_32.bdf
-set_global_assignment -name BDF_FILE components/ext20_32.bdf
-set_global_assignment -name BDF_FILE components/mux8_32.bdf
-set_global_assignment -name BDF_FILE components/ext1_32.bdf
-set_global_assignment -name BDF_FILE "cpu parts/aluOpCode.bdf"
-set_global_assignment -name BDF_FILE components/decoder_3_bit.bdf
-set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_id Top
-set_global_assignment -name VECTOR_WAVEFORM_FILE components/Waveform.vwf
 set_global_assignment -name EDA_NETLIST_WRITER_OUTPUT_DIR "C:/Users/ml240205d/Desktop/riscv-system-main/simulation/qsim/" -section_id eda_simulation
 set_global_assignment -name EDA_GENERATE_FUNCTIONAL_NETLIST ON -section_id eda_simulation
-set_global_assignment -name BDF_FILE INC_Register.bdf
-set_global_assignment -name QIP_FILE components/const_4.qip
-set_global_assignment -name BDF_FILE components/PC_Register.bdf
+set_global_assignment -name STRATIX_DEVICE_IO_STANDARD "2.5 V"
+set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
+set_global_assignment -name MAX_CORE_JUNCTION_TEMP 85
+set_location_assignment PIN_D2 -to RDnotWR
+set_location_assignment PIN_H6 -to addr[2]
+set_location_assignment PIN_H5 -to addr[1]
+set_location_assignment PIN_J6 -to addr[0]
+set_location_assignment PIN_G21 -to CLK
+set_location_assignment PIN_J3 -to data[2]
+set_location_assignment PIN_J2 -to data[1]
+set_location_assignment PIN_J1 -to data[0]
+set_location_assignment PIN_J7 -to din[2]
+set_location_assignment PIN_G5 -to din[1]
+set_location_assignment PIN_G4 -to din[0]
+set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_id Top
+set_global_assignment -name POWER_PRESET_COOLING_SOLUTION "23 MM HEAT SINK WITH 200 LFPM AIRFLOW"
+set_global_assignment -name POWER_BOARD_THERMAL_MODEL "NONE (CONSERVATIVE)"
+set_global_assignment -name SEARCH_PATH "c:\\users\\marko\\documents\\projects\\riscv-system-main\\components"
+set_global_assignment -name SOURCE_FILE ram_megawizard.cmp
+set_global_assignment -name QIP_FILE ram_megawizard.qip
+set_global_assignment -name BDF_FILE riscv_top_level.bdf
+set_global_assignment -name BDF_FILE riscv_core.bdf
+set_global_assignment -name BDF_FILE register_file.bdf
+set_global_assignment -name BDF_FILE op_decoder.bdf
+set_global_assignment -name BDF_FILE memory_interface.bdf
+set_global_assignment -name BDF_FILE alu_opcode.bdf
+set_global_assignment -name BDF_FILE alu.bdf
+set_global_assignment -name VHDL_FILE ram_megawizard.vhd

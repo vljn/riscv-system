@@ -13,9 +13,12 @@
 --applicable agreement for further details.
 
 
-component const_max
+component mux2_4
 	PORT
 	(
-		result		: OUT STD_LOGIC_VECTOR (31 DOWNTO 0)
+		data0x		: IN STD_LOGIC_VECTOR (3 DOWNTO 0);
+		data1x		: IN STD_LOGIC_VECTOR (3 DOWNTO 0);
+		sel		: IN STD_LOGIC ;
+		result		: OUT STD_LOGIC_VECTOR (3 DOWNTO 0)
 	);
 end component;

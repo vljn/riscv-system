@@ -5815,7 +5815,7 @@ applicable agreement for further details.
 )
 (symbol
 	(rect 1096 336 1336 448)
-	(text "GP_Register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
+	(text "ld_register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
 	(text "inst2" (rect 8 98 30 109)(font "DejaVu Sans Condensed" ))
 	(port
 		(pt 0 32)
@@ -5851,7 +5851,7 @@ applicable agreement for further details.
 )
 (symbol
 	(rect 1096 528 1336 640)
-	(text "GP_Register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
+	(text "ld_register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
 	(text "inst3" (rect 8 98 30 109)(font "DejaVu Sans Condensed" ))
 	(port
 		(pt 0 32)
@@ -5887,7 +5887,7 @@ applicable agreement for further details.
 )
 (symbol
 	(rect 1776 -40 2016 72)
-	(text "GP_Register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
+	(text "ld_register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
 	(text "inst4" (rect 8 98 30 109)(font "DejaVu Sans Condensed" ))
 	(port
 		(pt 0 32)
@@ -5923,7 +5923,7 @@ applicable agreement for further details.
 )
 (symbol
 	(rect 1776 152 2016 264)
-	(text "GP_Register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
+	(text "ld_register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
 	(text "inst5" (rect 8 98 30 109)(font "DejaVu Sans Condensed" ))
 	(port
 		(pt 0 32)
@@ -5959,7 +5959,7 @@ applicable agreement for further details.
 )
 (symbol
 	(rect 1776 336 2016 448)
-	(text "GP_Register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
+	(text "ld_register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
 	(text "inst6" (rect 8 98 30 109)(font "DejaVu Sans Condensed" ))
 	(port
 		(pt 0 32)
@@ -5995,7 +5995,7 @@ applicable agreement for further details.
 )
 (symbol
 	(rect 1776 528 2016 640)
-	(text "GP_Register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
+	(text "ld_register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
 	(text "inst7" (rect 8 98 30 109)(font "DejaVu Sans Condensed" ))
 	(port
 		(pt 0 32)
@@ -6031,7 +6031,7 @@ applicable agreement for further details.
 )
 (symbol
 	(rect 2456 -40 2696 72)
-	(text "GP_Register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
+	(text "ld_register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
 	(text "inst8" (rect 8 98 30 109)(font "DejaVu Sans Condensed" ))
 	(port
 		(pt 0 32)
@@ -6067,7 +6067,7 @@ applicable agreement for further details.
 )
 (symbol
 	(rect 2456 152 2696 264)
-	(text "GP_Register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
+	(text "ld_register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
 	(text "inst9" (rect 8 98 30 109)(font "DejaVu Sans Condensed" ))
 	(port
 		(pt 0 32)
@@ -6103,7 +6103,7 @@ applicable agreement for further details.
 )
 (symbol
 	(rect 2456 336 2696 448)
-	(text "GP_Register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
+	(text "ld_register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
 	(text "inst10" (rect 8 98 36 109)(font "DejaVu Sans Condensed" ))
 	(port
 		(pt 0 32)
@@ -6139,7 +6139,7 @@ applicable agreement for further details.
 )
 (symbol
 	(rect 2456 528 2696 640)
-	(text "GP_Register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
+	(text "ld_register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
 	(text "inst11" (rect 8 98 36 109)(font "DejaVu Sans Condensed" ))
 	(port
 		(pt 0 32)
@@ -6175,7 +6175,7 @@ applicable agreement for further details.
 )
 (symbol
 	(rect 3144 -40 3384 72)
-	(text "GP_Register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
+	(text "ld_register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
 	(text "inst12" (rect 8 98 36 109)(font "DejaVu Sans Condensed" ))
 	(port
 		(pt 0 32)
@@ -6211,7 +6211,7 @@ applicable agreement for further details.
 )
 (symbol
 	(rect 3144 152 3384 264)
-	(text "GP_Register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
+	(text "ld_register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
 	(text "inst13" (rect 8 98 36 109)(font "DejaVu Sans Condensed" ))
 	(port
 		(pt 0 32)
@@ -6247,7 +6247,7 @@ applicable agreement for further details.
 )
 (symbol
 	(rect 3144 336 3384 448)
-	(text "GP_Register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
+	(text "ld_register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
 	(text "inst14" (rect 8 98 36 109)(font "DejaVu Sans Condensed" ))
 	(port
 		(pt 0 32)
@@ -6283,7 +6283,7 @@ applicable agreement for further details.
 )
 (symbol
 	(rect 3144 528 3384 640)
-	(text "GP_Register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
+	(text "ld_register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
 	(text "inst15" (rect 8 98 36 109)(font "DejaVu Sans Condensed" ))
 	(port
 		(pt 0 32)
@@ -6319,7 +6319,7 @@ applicable agreement for further details.
 )
 (symbol
 	(rect 1096 720 1336 832)
-	(text "GP_Register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
+	(text "ld_register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
 	(text "inst16" (rect 8 98 36 109)(font "DejaVu Sans Condensed" ))
 	(port
 		(pt 0 32)
@@ -6355,7 +6355,7 @@ applicable agreement for further details.
 )
 (symbol
 	(rect 1096 912 1336 1024)
-	(text "GP_Register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
+	(text "ld_register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
 	(text "inst17" (rect 8 98 36 109)(font "DejaVu Sans Condensed" ))
 	(port
 		(pt 0 32)
@@ -6391,7 +6391,7 @@ applicable agreement for further details.
 )
 (symbol
 	(rect 1096 1096 1336 1208)
-	(text "GP_Register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
+	(text "ld_register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
 	(text "inst18" (rect 8 98 36 109)(font "DejaVu Sans Condensed" ))
 	(port
 		(pt 0 32)
@@ -6427,7 +6427,7 @@ applicable agreement for further details.
 )
 (symbol
 	(rect 1096 1288 1336 1400)
-	(text "GP_Register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
+	(text "ld_register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
 	(text "inst19" (rect 8 98 36 109)(font "DejaVu Sans Condensed" ))
 	(port
 		(pt 0 32)
@@ -6463,7 +6463,7 @@ applicable agreement for further details.
 )
 (symbol
 	(rect 1776 720 2016 832)
-	(text "GP_Register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
+	(text "ld_register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
 	(text "inst20" (rect 8 98 36 109)(font "DejaVu Sans Condensed" ))
 	(port
 		(pt 0 32)
@@ -6499,7 +6499,7 @@ applicable agreement for further details.
 )
 (symbol
 	(rect 1776 912 2016 1024)
-	(text "GP_Register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
+	(text "ld_register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
 	(text "inst21" (rect 8 98 36 109)(font "DejaVu Sans Condensed" ))
 	(port
 		(pt 0 32)
@@ -6535,7 +6535,7 @@ applicable agreement for further details.
 )
 (symbol
 	(rect 1776 1096 2016 1208)
-	(text "GP_Register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
+	(text "ld_register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
 	(text "inst22" (rect 8 98 36 109)(font "DejaVu Sans Condensed" ))
 	(port
 		(pt 0 32)
@@ -6571,7 +6571,7 @@ applicable agreement for further details.
 )
 (symbol
 	(rect 1776 1288 2016 1400)
-	(text "GP_Register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
+	(text "ld_register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
 	(text "inst23" (rect 8 98 36 109)(font "DejaVu Sans Condensed" ))
 	(port
 		(pt 0 32)
@@ -6607,7 +6607,7 @@ applicable agreement for further details.
 )
 (symbol
 	(rect 2456 720 2696 832)
-	(text "GP_Register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
+	(text "ld_register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
 	(text "inst24" (rect 8 98 36 109)(font "DejaVu Sans Condensed" ))
 	(port
 		(pt 0 32)
@@ -6643,7 +6643,7 @@ applicable agreement for further details.
 )
 (symbol
 	(rect 2456 912 2696 1024)
-	(text "GP_Register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
+	(text "ld_register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
 	(text "inst25" (rect 8 98 36 109)(font "DejaVu Sans Condensed" ))
 	(port
 		(pt 0 32)
@@ -6679,7 +6679,7 @@ applicable agreement for further details.
 )
 (symbol
 	(rect 2456 1096 2696 1208)
-	(text "GP_Register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
+	(text "ld_register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
 	(text "inst26" (rect 8 98 36 109)(font "DejaVu Sans Condensed" ))
 	(port
 		(pt 0 32)
@@ -6715,7 +6715,7 @@ applicable agreement for further details.
 )
 (symbol
 	(rect 2456 1288 2696 1400)
-	(text "GP_Register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
+	(text "ld_register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
 	(text "inst27" (rect 8 98 36 109)(font "DejaVu Sans Condensed" ))
 	(port
 		(pt 0 32)
@@ -6751,7 +6751,7 @@ applicable agreement for further details.
 )
 (symbol
 	(rect 3144 720 3384 832)
-	(text "GP_Register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
+	(text "ld_register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
 	(text "inst28" (rect 8 98 36 109)(font "DejaVu Sans Condensed" ))
 	(port
 		(pt 0 32)
@@ -6787,7 +6787,7 @@ applicable agreement for further details.
 )
 (symbol
 	(rect 3144 912 3384 1024)
-	(text "GP_Register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
+	(text "ld_register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
 	(text "inst29" (rect 8 98 36 109)(font "DejaVu Sans Condensed" ))
 	(port
 		(pt 0 32)
@@ -6823,7 +6823,7 @@ applicable agreement for further details.
 )
 (symbol
 	(rect 3144 1096 3384 1208)
-	(text "GP_Register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
+	(text "ld_register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
 	(text "inst30" (rect 8 98 36 109)(font "DejaVu Sans Condensed" ))
 	(port
 		(pt 0 32)
@@ -6859,7 +6859,7 @@ applicable agreement for further details.
 )
 (symbol
 	(rect 3144 1288 3384 1400)
-	(text "GP_Register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
+	(text "ld_register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
 	(text "inst31" (rect 8 98 36 109)(font "DejaVu Sans Condensed" ))
 	(port
 		(pt 0 32)
@@ -6895,7 +6895,7 @@ applicable agreement for further details.
 )
 (symbol
 	(rect 1096 -40 1336 72)
-	(text "GP_Register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
+	(text "ld_register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
 	(text "inst" (rect 8 98 24 109)(font "DejaVu Sans Condensed" ))
 	(port
 		(pt 0 32)
@@ -6931,7 +6931,7 @@ applicable agreement for further details.
 )
 (symbol
 	(rect 1096 152 1336 264)
-	(text "GP_Register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
+	(text "ld_register" (rect 5 0 74 13)(font "DejaVu Sans Condensed" (font_size 8)))
 	(text "inst1" (rect 8 98 30 109)(font "DejaVu Sans Condensed" ))
 	(port
 		(pt 0 32)
