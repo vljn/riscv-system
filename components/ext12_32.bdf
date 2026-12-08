@@ -52,8 +52,8 @@ applicable agreement for further details.
 	)
 )
 (connector
-	(text "IN11,IN11,IN11,IN11,IN11,IN11,IN11,IN11,IN11,IN11,IN11,IN11,IN11,IN11,IN11,IN11,IN11,IN11,IN11,IN11,IN[11.0]" (rect 502 56 1084 68)(font "Arial" ))
-	(pt 496 72)
+	(text "IN[11],IN[11],IN[11],IN[11],IN[11],IN[11],IN[11],IN[11],IN[11],IN[11],IN[11],IN[11],IN[11],IN[11],IN[11],IN[11],IN[11],IN[11],IN[11],IN[11],IN[11..0]" (rect 502 56 1230 68)(font "Arial" ))
 	(pt 576 72)
+	(pt 496 72)
 	(bus)
 )
