@@ -394,7 +394,7 @@ applicable agreement for further details.
 	(bus)
 )
 (connector
-	(text "zero" (rect 1136 584 1156 596)(font "Arial" ))
+	(text "zero[0]" (rect 1136 584 1169 596)(font "Arial" ))
 	(pt 1224 600)
 	(pt 1128 600)
 )
