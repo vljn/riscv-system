@@ -118,7 +118,7 @@ applicable agreement for further details.
 )
 (pin
 	(output)
-	(rect 520 1136 696 1152)
+	(rect 520 1040 696 1056)
 	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
 	(text "mxADDR" (rect 90 0 137 12)(font "Arial" ))
 	(pt 0 8)
@@ -198,7 +198,7 @@ applicable agreement for further details.
 )
 (pin
 	(output)
-	(rect 520 1232 696 1248)
+	(rect 520 1136 696 1152)
 	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
 	(text "mxA" (rect 90 0 113 12)(font "Arial" ))
 	(pt 0 8)
@@ -246,22 +246,6 @@ applicable agreement for further details.
 )
 (pin
 	(output)
-	(rect 520 864 696 880)
-	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
-	(text "wrAB" (rect 90 0 114 12)(font "Arial" ))
-	(pt 0 8)
-	(drawing
-		(line (pt 0 8)(pt 52 8))
-		(line (pt 52 4)(pt 78 4))
-		(line (pt 52 12)(pt 78 12))
-		(line (pt 52 12)(pt 52 4))
-		(line (pt 78 4)(pt 82 8))
-		(line (pt 82 8)(pt 78 12))
-		(line (pt 78 12)(pt 82 8))
-	)
-)
-(pin
-	(output)
 	(rect 936 480 1112 496)
 	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
 	(text "mxB[2..0]" (rect 90 0 138 12)(font "Arial" ))
@@ -278,7 +262,7 @@ applicable agreement for further details.
 )
 (pin
 	(output)
-	(rect 520 960 696 976)
+	(rect 520 864 696 880)
 	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
 	(text "RD" (rect 90 0 106 12)(font "Arial" ))
 	(pt 0 8)
@@ -393,39 +377,7 @@ applicable agreement for further details.
 	)
 )
 (symbol
-	(rect 432 848 496 896)
-	(text "AND2" (rect 1 0 25 10)(font "Arial" (font_size 6)))
-	(text "inst6" (rect 3 37 26 49)(font "Arial" ))
-	(port
-		(pt 0 16)
-		(input)
-		(text "IN1" (rect 2 7 19 19)(font "Courier New" (bold))(invisible))
-		(text "IN1" (rect 2 7 19 19)(font "Courier New" (bold))(invisible))
-		(line (pt 0 16)(pt 14 16))
-	)
-	(port
-		(pt 0 32)
-		(input)
-		(text "IN2" (rect 2 23 19 35)(font "Courier New" (bold))(invisible))
-		(text "IN2" (rect 2 23 19 35)(font "Courier New" (bold))(invisible))
-		(line (pt 0 32)(pt 14 32))
-	)
-	(port
-		(pt 64 24)
-		(output)
-		(text "OUT" (rect 48 15 65 27)(font "Courier New" (bold))(invisible))
-		(text "OUT" (rect 48 15 65 27)(font "Courier New" (bold))(invisible))
-		(line (pt 42 24)(pt 64 24))
-	)
-	(drawing
-		(line (pt 14 12)(pt 30 12))
-		(line (pt 14 37)(pt 31 37))
-		(line (pt 14 12)(pt 14 37))
-		(arc (pt 31 37)(pt 30 12)(rect 18 12 43 37))
-	)
-)
-(symbol
-	(rect 424 1168 488 1216)
+	(rect 424 1072 488 1120)
 	(text "AND2" (rect 1 0 25 10)(font "Arial" (font_size 6)))
 	(text "inst7" (rect 3 37 26 49)(font "Arial" ))
 	(port
@@ -507,40 +459,7 @@ applicable agreement for further details.
 	)
 )
 (symbol
-	(rect 312 872 376 920)
-	(text "OR2" (rect 1 0 19 10)(font "Arial" (font_size 6)))
-	(text "inst15" (rect 3 37 32 49)(font "Arial" ))
-	(port
-		(pt 0 32)
-		(input)
-		(text "IN2" (rect 2 23 19 35)(font "Courier New" (bold))(invisible))
-		(text "IN2" (rect 2 23 19 35)(font "Courier New" (bold))(invisible))
-		(line (pt 0 32)(pt 15 32))
-	)
-	(port
-		(pt 0 16)
-		(input)
-		(text "IN1" (rect 2 7 19 19)(font "Courier New" (bold))(invisible))
-		(text "IN1" (rect 2 7 19 19)(font "Courier New" (bold))(invisible))
-		(line (pt 0 16)(pt 15 16))
-	)
-	(port
-		(pt 64 24)
-		(output)
-		(text "OUT" (rect 48 15 65 27)(font "Courier New" (bold))(invisible))
-		(text "OUT" (rect 48 15 65 27)(font "Courier New" (bold))(invisible))
-		(line (pt 48 24)(pt 64 24))
-	)
-	(drawing
-		(line (pt 14 36)(pt 25 36))
-		(line (pt 14 13)(pt 25 13))
-		(arc (pt 7 29)(pt 7 19)(rect -14 8 19 41))
-		(arc (pt 49 24)(pt 25 13)(rect -6 13 57 76))
-		(arc (pt 25 35)(pt 49 24)(rect -6 -27 57 36))
-	)
-)
-(symbol
-	(rect 328 952 392 1000)
+	(rect 328 856 392 904)
 	(text "AND2" (rect 1 0 25 10)(font "Arial" (font_size 6)))
 	(text "inst8" (rect 3 37 26 49)(font "Arial" ))
 	(port
@@ -604,7 +523,7 @@ applicable agreement for further details.
 	)
 )
 (symbol
-	(rect 240 1168 304 1216)
+	(rect 240 1072 304 1120)
 	(text "OR2" (rect 1 0 19 10)(font "Arial" (font_size 6)))
 	(text "inst17" (rect 3 37 32 49)(font "Arial" ))
 	(port
@@ -637,7 +556,7 @@ applicable agreement for further details.
 	)
 )
 (symbol
-	(rect 456 944 520 992)
+	(rect 456 848 520 896)
 	(text "OR3" (rect 1 0 19 10)(font "Arial" (font_size 6)))
 	(text "inst18" (rect 3 37 32 49)(font "Arial" ))
 	(port
@@ -742,7 +661,7 @@ applicable agreement for further details.
 	)
 )
 (symbol
-	(rect 240 944 304 992)
+	(rect 240 848 304 896)
 	(text "OR2" (rect 1 0 19 10)(font "Arial" (font_size 6)))
 	(text "inst23" (rect 3 37 32 49)(font "Arial" ))
 	(port
@@ -937,7 +856,7 @@ applicable agreement for further details.
 	)
 )
 (symbol
-	(rect 552 1040 600 1072)
+	(rect 552 944 600 976)
 	(text "WIRE" (rect 1 0 24 10)(font "Arial" (font_size 6)))
 	(text "inst3" (rect 3 21 26 33)(font "Arial" ))
 	(port
@@ -1085,16 +1004,6 @@ applicable agreement for further details.
 	(bus)
 )
 (connector
-	(text "step5" (rect 368 264 395 276)(font "Arial" ))
-	(pt 392 264)
-	(pt 416 264)
-)
-(connector
-	(text "step4S" (rect 384 232 418 244)(font "Arial" ))
-	(pt 392 248)
-	(pt 416 248)
-)
-(connector
 	(pt 696 256)
 	(pt 800 256)
 )
@@ -1172,11 +1081,6 @@ applicable agreement for further details.
 	(pt 520 776)
 )
 (connector
-	(text "step4LS" (rect 801 792 841 804)(font "Arial" ))
-	(pt 816 784)
-	(pt 848 784)
-)
-(connector
 	(text "step1" (rect 808 752 835 764)(font "Arial" ))
 	(pt 816 768)
 	(pt 848 768)
@@ -1184,37 +1088,6 @@ applicable agreement for further details.
 (connector
 	(pt 912 776)
 	(pt 936 776)
-)
-(connector
-	(pt 384 896)
-	(pt 376 896)
-)
-(connector
-	(pt 384 896)
-	(pt 384 880)
-)
-(connector
-	(text "step3" (rect 394 848 421 860)(font "Arial" ))
-	(pt 400 864)
-	(pt 432 864)
-)
-(connector
-	(pt 384 880)
-	(pt 432 880)
-)
-(connector
-	(text "L" (rect 285 904 290 916)(font "Arial" ))
-	(pt 296 904)
-	(pt 312 904)
-)
-(connector
-	(text "S" (rect 281 880 288 892)(font "Arial" ))
-	(pt 296 888)
-	(pt 312 888)
-)
-(connector
-	(pt 496 872)
-	(pt 520 872)
 )
 (connector
 	(pt 920 872)
@@ -1237,87 +1110,13 @@ applicable agreement for further details.
 	(pt 920 920)
 )
 (connector
-	(text "step2" (rect 416 952 443 964)(font "Arial" ))
-	(pt 456 968)
-	(pt 408 968)
-)
-(connector
-	(pt 456 960)
-	(pt 448 960)
-)
-(connector
-	(text "L" (rect 312 968 317 980)(font "Arial" ))
-	(pt 328 984)
-	(pt 304 984)
-)
-(connector
-	(text "mxB[0]" (rect 664 1040 699 1052)(font "Arial" ))
-	(pt 600 1056)
-	(pt 696 1056)
-)
-(connector
-	(pt 440 976)
-	(pt 440 1056)
-)
-(connector
-	(pt 552 1056)
-	(pt 440 1056)
-)
-(connector
-	(text "step4L" (rect 398 984 431 996)(font "Arial" ))
-	(pt 392 976)
-	(pt 440 976)
-)
-(connector
-	(pt 440 976)
-	(pt 456 976)
-)
-(connector
-	(pt 448 960)
-	(pt 448 952)
-)
-(connector
-	(text "step1" (rect 416 936 443 948)(font "Arial" ))
-	(pt 448 952)
-	(pt 408 952)
-)
-(connector
-	(pt 304 968)
-	(pt 328 968)
-)
-(connector
-	(text "step4" (rect 184 944 211 956)(font "Arial" ))
-	(pt 184 960)
-	(pt 240 960)
-)
-(connector
-	(text "step5" (rect 184 960 211 972)(font "Arial" ))
-	(pt 184 976)
-	(pt 240 976)
-)
-(connector
 	(text "L" (rect 808 936 813 948)(font "Arial" ))
 	(pt 816 928)
 	(pt 840 928)
 )
 (connector
-	(text "step5" (rect 808 896 835 908)(font "Arial" ))
-	(pt 840 912)
-	(pt 816 912)
-)
-(connector
 	(pt 904 1056)
 	(pt 912 1056)
-)
-(connector
-	(text "step4S" (rect 918 1072 952 1084)(font "Arial" ))
-	(pt 912 1056)
-	(pt 936 1056)
-)
-(connector
-	(text "step4" (rect 808 1032 835 1044)(font "Arial" ))
-	(pt 816 1048)
-	(pt 840 1048)
 )
 (connector
 	(text "S" (rect 808 1072 815 1084)(font "Arial" ))
@@ -1338,60 +1137,8 @@ applicable agreement for further details.
 	(pt 936 1232)
 )
 (connector
-	(pt 912 1056)
-	(pt 912 1144)
-)
-(connector
 	(pt 912 1144)
 	(pt 912 1232)
-)
-(connector
-	(pt 504 1144)
-	(pt 520 1144)
-)
-(connector
-	(pt 504 1240)
-	(pt 520 1240)
-)
-(connector
-	(text "S" (rect 184 1168 191 1180)(font "Arial" ))
-	(pt 240 1184)
-	(pt 184 1184)
-)
-(connector
-	(text "L" (rect 184 1208 189 1220)(font "Arial" ))
-	(pt 184 1200)
-	(pt 240 1200)
-)
-(connector
-	(pt 304 1192)
-	(pt 328 1192)
-)
-(connector
-	(pt 424 1200)
-	(pt 328 1200)
-)
-(connector
-	(pt 328 1192)
-	(pt 328 1200)
-)
-(connector
-	(text "step4" (rect 362 1168 389 1180)(font "Arial" ))
-	(pt 424 1184)
-	(pt 352 1184)
-)
-(connector
-	(text "step4LS" (rect 513 1184 553 1196)(font "Arial" ))
-	(pt 504 1192)
-	(pt 488 1192)
-)
-(connector
-	(pt 504 1144)
-	(pt 504 1192)
-)
-(connector
-	(pt 504 1192)
-	(pt 504 1240)
 )
 (connector
 	(text "cnt[31..0]" (rect 1088 240 1135 252)(font "Arial" ))
@@ -1410,12 +1157,154 @@ applicable agreement for further details.
 	(pt 1176 256)
 	(bus)
 )
+(connector
+	(text "step2" (rect 416 856 443 868)(font "Arial" ))
+	(pt 456 872)
+	(pt 408 872)
+)
+(connector
+	(pt 456 864)
+	(pt 448 864)
+)
+(connector
+	(text "L" (rect 312 872 317 884)(font "Arial" ))
+	(pt 328 888)
+	(pt 304 888)
+)
+(connector
+	(text "mxB[0]" (rect 664 944 699 956)(font "Arial" ))
+	(pt 600 960)
+	(pt 696 960)
+)
+(connector
+	(pt 440 880)
+	(pt 440 960)
+)
+(connector
+	(pt 552 960)
+	(pt 440 960)
+)
+(connector
+	(pt 448 864)
+	(pt 448 856)
+)
+(connector
+	(text "step1" (rect 416 840 443 852)(font "Arial" ))
+	(pt 448 856)
+	(pt 408 856)
+)
+(connector
+	(pt 304 872)
+	(pt 328 872)
+)
+(connector
+	(pt 440 880)
+	(pt 456 880)
+)
+(connector
+	(pt 504 1048)
+	(pt 520 1048)
+)
+(connector
+	(pt 504 1144)
+	(pt 520 1144)
+)
+(connector
+	(text "S" (rect 184 1072 191 1084)(font "Arial" ))
+	(pt 240 1088)
+	(pt 184 1088)
+)
+(connector
+	(text "L" (rect 184 1112 189 1124)(font "Arial" ))
+	(pt 184 1104)
+	(pt 240 1104)
+)
+(connector
+	(pt 304 1096)
+	(pt 328 1096)
+)
+(connector
+	(pt 424 1104)
+	(pt 328 1104)
+)
+(connector
+	(pt 328 1096)
+	(pt 328 1104)
+)
+(connector
+	(pt 504 1048)
+	(pt 504 1096)
+)
+(connector
+	(pt 504 1096)
+	(pt 504 1144)
+)
+(connector
+	(text "step3" (rect 184 848 211 860)(font "Arial" ))
+	(pt 184 864)
+	(pt 240 864)
+)
+(connector
+	(text "step4" (rect 184 864 211 876)(font "Arial" ))
+	(pt 184 880)
+	(pt 240 880)
+)
+(connector
+	(text "step3" (rect 362 1072 389 1084)(font "Arial" ))
+	(pt 424 1088)
+	(pt 352 1088)
+)
+(connector
+	(text "step3LS" (rect 513 1088 553 1100)(font "Arial" ))
+	(pt 504 1096)
+	(pt 488 1096)
+)
+(connector
+	(text "step3" (rect 808 1032 835 1044)(font "Arial" ))
+	(pt 816 1048)
+	(pt 840 1048)
+)
+(connector
+	(text "step4" (rect 808 896 835 908)(font "Arial" ))
+	(pt 840 912)
+	(pt 816 912)
+)
+(connector
+	(text "step3LS" (rect 801 792 841 804)(font "Arial" ))
+	(pt 816 784)
+	(pt 848 784)
+)
+(connector
+	(text "<<__$DEF_ALIAS1886>>" (rect 398 888 521 900)(font "Arial" )(invisible))
+	(pt 392 880)
+	(pt 440 880)
+)
+(connector
+	(text "<<__$DEF_ALIAS1888>>" (rect 918 1072 1041 1084)(font "Arial" )(invisible))
+	(pt 912 1056)
+	(pt 936 1056)
+)
+(connector
+	(text "step3S" (rect 384 232 418 244)(font "Arial" ))
+	(pt 392 248)
+	(pt 416 248)
+)
+(connector
+	(text "step4" (rect 368 264 395 276)(font "Arial" ))
+	(pt 392 264)
+	(pt 416 264)
+)
+(connector
+	(text "step3S" (rect 896 1099 908 1133)(font "Arial" )(vertical))
+	(pt 912 1056)
+	(pt 912 1144)
+)
 (junction (pt 696 256))
 (junction (pt 920 920))
-(junction (pt 440 976))
 (junction (pt 912 1056))
 (junction (pt 912 1144))
-(junction (pt 504 1192))
+(junction (pt 440 880))
+(junction (pt 504 1096))
 (text "Branching logic" (rect 320 416 407 430)(font "Arial" (font_size 8)))
 (text "Zero and one" (rect 168 416 244 430)(font "Arial" (font_size 8)))
 (text "Step counter" (rect 616 416 689 430)(font "Arial" (font_size 8)))

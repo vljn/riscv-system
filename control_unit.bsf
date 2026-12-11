@@ -20,9 +20,9 @@ applicable agreement for further details.
 */
 (header "symbol" (version "1.2"))
 (symbol
-	(rect 16 16 176 336)
+	(rect 16 16 176 304)
 	(text "control_unit" (rect 5 0 71 14)(font "Arial" (font_size 8)))
-	(text "inst" (rect 8 304 25 316)(font "Arial" ))
+	(text "inst" (rect 8 272 25 284)(font "Arial" ))
 	(port
 		(pt 0 32)
 		(input)
@@ -103,8 +103,8 @@ applicable agreement for further details.
 	(port
 		(pt 160 160)
 		(output)
-		(text "wrAB" (rect 0 0 34 14)(font "Arial" (font_size 8)))
-		(text "wrAB" (rect 105 155 139 169)(font "Arial" (font_size 8)))
+		(text "RD" (rect 0 0 16 14)(font "Arial" (font_size 8)))
+		(text "RD" (rect 123 155 139 169)(font "Arial" (font_size 8)))
 		(line (pt 160 160)(pt 144 160))
 	)
 	(port
@@ -117,8 +117,8 @@ applicable agreement for further details.
 	(port
 		(pt 160 192)
 		(output)
-		(text "RD" (rect 0 0 16 14)(font "Arial" (font_size 8)))
-		(text "RD" (rect 123 187 139 201)(font "Arial" (font_size 8)))
+		(text "mxADDR" (rect 0 0 50 14)(font "Arial" (font_size 8)))
+		(text "mxADDR" (rect 89 187 139 201)(font "Arial" (font_size 8)))
 		(line (pt 160 192)(pt 144 192))
 	)
 	(port
@@ -131,8 +131,8 @@ applicable agreement for further details.
 	(port
 		(pt 160 224)
 		(output)
-		(text "mxADDR" (rect 0 0 50 14)(font "Arial" (font_size 8)))
-		(text "mxADDR" (rect 89 219 139 233)(font "Arial" (font_size 8)))
+		(text "mxA" (rect 0 0 25 14)(font "Arial" (font_size 8)))
+		(text "mxA" (rect 114 219 139 233)(font "Arial" (font_size 8)))
 		(line (pt 160 224)(pt 144 224))
 	)
 	(port
@@ -145,18 +145,11 @@ applicable agreement for further details.
 	(port
 		(pt 160 256)
 		(output)
-		(text "mxA" (rect 0 0 25 14)(font "Arial" (font_size 8)))
-		(text "mxA" (rect 114 251 139 265)(font "Arial" (font_size 8)))
-		(line (pt 160 256)(pt 144 256))
-	)
-	(port
-		(pt 160 272)
-		(output)
 		(text "cnt[31..0]" (rect 0 0 53 14)(font "Arial" (font_size 8)))
-		(text "cnt[31..0]" (rect 86 267 139 281)(font "Arial" (font_size 8)))
-		(line (pt 160 272)(pt 144 272)(line_width 3))
+		(text "cnt[31..0]" (rect 86 251 139 265)(font "Arial" (font_size 8)))
+		(line (pt 160 256)(pt 144 256)(line_width 3))
 	)
 	(drawing
-		(rectangle (rect 16 16 144 304))
+		(rectangle (rect 16 16 144 272))
 	)
 )
