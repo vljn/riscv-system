@@ -103,8 +103,8 @@ applicable agreement for further details.
 	(port
 		(pt 160 160)
 		(output)
-		(text "wrAB" (rect 0 0 34 14)(font "Arial" (font_size 8)))
-		(text "wrAB" (rect 105 155 139 169)(font "Arial" (font_size 8)))
+		(text "RD" (rect 0 0 16 14)(font "Arial" (font_size 8)))
+		(text "RD" (rect 123 155 139 169)(font "Arial" (font_size 8)))
 		(line (pt 160 160)(pt 144 160))
 	)
 	(port
@@ -117,8 +117,8 @@ applicable agreement for further details.
 	(port
 		(pt 160 192)
 		(output)
-		(text "RD" (rect 0 0 16 14)(font "Arial" (font_size 8)))
-		(text "RD" (rect 123 187 139 201)(font "Arial" (font_size 8)))
+		(text "mxADDR" (rect 0 0 50 14)(font "Arial" (font_size 8)))
+		(text "mxADDR" (rect 89 187 139 201)(font "Arial" (font_size 8)))
 		(line (pt 160 192)(pt 144 192))
 	)
 	(port
@@ -131,8 +131,8 @@ applicable agreement for further details.
 	(port
 		(pt 160 224)
 		(output)
-		(text "mxADDR" (rect 0 0 50 14)(font "Arial" (font_size 8)))
-		(text "mxADDR" (rect 89 219 139 233)(font "Arial" (font_size 8)))
+		(text "mxA" (rect 0 0 25 14)(font "Arial" (font_size 8)))
+		(text "mxA" (rect 114 219 139 233)(font "Arial" (font_size 8)))
 		(line (pt 160 224)(pt 144 224))
 	)
 	(port
@@ -141,13 +141,6 @@ applicable agreement for further details.
 		(text "DATAOut" (rect 0 0 54 14)(font "Arial" (font_size 8)))
 		(text "DATAOut" (rect 85 235 139 249)(font "Arial" (font_size 8)))
 		(line (pt 160 240)(pt 144 240))
-	)
-	(port
-		(pt 160 256)
-		(output)
-		(text "mxA" (rect 0 0 25 14)(font "Arial" (font_size 8)))
-		(text "mxA" (rect 114 251 139 265)(font "Arial" (font_size 8)))
-		(line (pt 160 256)(pt 144 256))
 	)
 	(drawing
 		(rectangle (rect 16 16 144 272))
