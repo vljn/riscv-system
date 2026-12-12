@@ -39,7 +39,7 @@ USE ieee.std_logic_1164.all;
 LIBRARY lpm;
 USE lpm.lpm_components.all;
 
-ENTITY mux16_32_bit IS
+ENTITY mux16_32 IS
 	PORT
 	(
 		data0x		: IN STD_LOGIC_VECTOR (31 DOWNTO 0);
@@ -61,10 +61,10 @@ ENTITY mux16_32_bit IS
 		sel		: IN STD_LOGIC_VECTOR (3 DOWNTO 0);
 		result		: OUT STD_LOGIC_VECTOR (31 DOWNTO 0)
 	);
-END mux16_32_bit;
+END mux16_32;
 
 
-ARCHITECTURE SYN OF mux16_32_bit IS
+ARCHITECTURE SYN OF mux16_32 IS
 
 --	type STD_LOGIC_2D is array (NATURAL RANGE <>, NATURAL RANGE <>) of STD_LOGIC;
 
