@@ -1,0 +1,24 @@
+-- Quartus II Memory Initialization File (.mif)
+-- Format: zzzzzzyyxxxxxxxxxxxxxxxx (24 bits)
+-- x[15..0]: [mxB[2], mxB[1], mxB[0], mxA, mxGPR, wrGPR, DATAOut, mxByteEnable, WR, RD, mxADDR, ADDROut, ldIR, mxPC, incPC, ldPC]
+
+WIDTH=24;
+DEPTH=64;
+
+ADDRESS_RADIX=HEX;
+DATA_RADIX=HEX;
+
+CONTENT BEGIN
+    00 : 000005; -- madr0: ldPC, mxPC
+    01 : 000052; -- madr1: incPC, ADDROut, RD
+    02 : 000008; -- madr2: ldIR
+    03 : 020000; -- madr3: bropr
+    04 : 051400; -- madr4: mxA, wrGPR, br madr1
+    05 : 053400; -- madr5: mxA, mxB[0], wrGPR, br madr1
+    06 : 003070; -- madr6: mxB[0], mxA, ADDROut, mxADDR, RD
+    07 : 050C00; -- madr7: mxGPR, wrGPR, br madr1
+    08 : 0550B0; -- madr8: mxB[1], mxA, ADDROut, mxADDR, WR, br madr1
+    09 : 070000; -- madr9: if !branch jump madr1
+    0A : 05A001; -- madr10: mxB[0], mxB[2], ldPC, br madr1
+    [0B..3F] : 000000;
+END;

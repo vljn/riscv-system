@@ -1,0 +1,16 @@
+madr0: ldPC, mxPC // start
+madr1: incPC, ADDROut, RD // fetch
+madr2: ldIR // fetch
+madr3: bropr
+// OP
+madr4: mxA, wrGPR, br madr1
+// OP_IMM
+madr5: mxA, mxB[0], wrGPR, br madr1
+// LOAD
+madr6: mxB[0], mxA, ADDROut, mxADDR, RD
+madr7: mxGPR, wrGPR, br madr1
+// STORE
+madr8: mxB[1], mxA, ADDROut, mxADDR, WR, br madr1
+// BRANCH
+madr9: if !branch jump madr1
+madr10: mxB[0], mxB[2], ldPC, br madr1
